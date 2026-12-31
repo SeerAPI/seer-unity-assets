@@ -1,0 +1,37 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6943497729767635973
+    },
+    "m_Name": "skeleton_Data",
+    "dataName": "1301184_1",
+    "dragonBonesJSON": {
+        "m_FileID": 0,
+        "m_PathID": 1884131531122142497
+    },
+    "textureAtlas": [
+        {
+            "textureAtlasJSON": {
+                "m_FileID": 0,
+                "m_PathID": 8564037775312156340
+            },
+            "texture": {
+                "m_FileID": 0,
+                "m_PathID": -172805526320648551
+            },
+            "material": {
+                "m_FileID": 0,
+                "m_PathID": 5263815853964029553
+            },
+            "uiMaterial": {
+                "m_FileID": 0,
+                "m_PathID": -7299783543050442030
+            }
+        }
+    ]
+}
