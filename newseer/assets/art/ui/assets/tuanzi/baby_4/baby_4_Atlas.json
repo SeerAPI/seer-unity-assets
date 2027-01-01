@@ -1,0 +1,22 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1008803689438726606
+    },
+    "m_Name": "baby_4_Atlas",
+    "atlasFile": {
+        "m_FileID": 0,
+        "m_PathID": 8586235787030635169
+    },
+    "materials": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 2289774293505250305
+        }
+    ]
+}

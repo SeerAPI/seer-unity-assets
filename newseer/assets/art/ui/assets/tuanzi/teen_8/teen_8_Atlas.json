@@ -1,0 +1,22 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1008803689438726606
+    },
+    "m_Name": "teen_8_Atlas",
+    "atlasFile": {
+        "m_FileID": 0,
+        "m_PathID": 2367617390761974757
+    },
+    "materials": [
+        {
+            "m_FileID": 0,
+            "m_PathID": -7440050618050600805
+        }
+    ]
+}

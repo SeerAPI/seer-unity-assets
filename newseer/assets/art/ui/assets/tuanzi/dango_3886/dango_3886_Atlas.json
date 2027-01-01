@@ -1,0 +1,22 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1008803689438726606
+    },
+    "m_Name": "dango_3886_Atlas",
+    "atlasFile": {
+        "m_FileID": 0,
+        "m_PathID": -539649839861840569
+    },
+    "materials": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 1527353236349826160
+        }
+    ]
+}
